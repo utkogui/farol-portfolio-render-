@@ -1,0 +1,7 @@
+Para voltar a gerar esta pasta a partir do código:
+
+  cd ../farol-portfolio && npm run preparar-render
+
+Ou, dentro de farol-portfolio:
+
+  ./atualizar-render.sh

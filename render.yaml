@@ -1,0 +1,8 @@
+# Blueprint Render — Static Site (ficheiros já gerados na raiz do repositório)
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: farol-portfolio
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: .
